@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #09090b;
+    color: #fafafa;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Luxury Obsidian + Champagne Gold Glassmorphism Surfaces */
+.obsidian-canvas {
+  background-color: #09090b;
+  background-image: radial-gradient(
+    ellipse 85% 45% at 50% -12%,
+    rgba(212, 175, 55, 0.06),
+    transparent
+  );
+}
+
+.glass-card {
+  background: rgba(20, 20, 23, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.glass-card-gold {
+  background: rgba(20, 20, 23, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  box-shadow: 0 0 24px -8px rgba(212, 175, 55, 0.12);
+}
+
+.gold-hairline {
+  border-color: rgba(212, 175, 55, 0.28);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fafafa 0%, #e5c76b 50%, #c5a059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #d4af37 0%, #e5c76b 50%, #c5a059 100%);
+  color: #09090b;
+  font-weight: 600;
+  border: 1px solid #e5c76b;
+  transition: all 0.15s ease;
+}
+
+.btn-gold:hover:not(:disabled) {
+  filter: brightness(1.08);
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.35);
+}
+
+.btn-gold:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-obsidian {
+  background: rgba(24, 24, 27, 0.75);
+  color: #fafafa;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: all 0.15s ease;
+}
+
+.btn-obsidian:hover:not(:disabled) {
+  border-color: rgba(212, 175, 55, 0.45);
+  color: #e5c76b;
+}
+
+/* Removed corner brackets for clean executive glassmorphism */
+.precision-corners {
+  position: relative;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.45);
+}

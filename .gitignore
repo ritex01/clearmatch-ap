@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+backend/.env
+*.env.local
+
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+backend/ap_system.db*
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Uploads / Temp / Logs
+backend/uploads/
+*.log
+.DS_Store
+Thumbs.db
